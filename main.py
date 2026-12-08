@@ -7,6 +7,7 @@ import os
 
 def main():
     # The single best real-world upgrade for instant noodles
+    # Fermented black bean paste (douchi) adds deep umami; fried shallots give aroma and crunch
     sentence = (
         "Swirl in a spoonful of fermented black bean paste and finish with crisp fried shallots — "
         "the umami depth and crunch turn instant broth into a restaurant ramen."
